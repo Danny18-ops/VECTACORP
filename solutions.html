@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-bs-spy="scroll" data-bs-target="#solutions-nav" data-bs-smooth-scroll="true" tabindex="0">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vecta Corp — Solutions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+      .nav-wrap { padding-top: 1rem; padding-bottom: 0.5rem; }
+      .brand-title { font-weight: 700; letter-spacing: .5px; }
+      .content-wrap { margin-top: 1.25rem; }
+      .section-block { scroll-margin-top: 90px; }
+      #solutions-nav { position: sticky; top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <!-- Shared top navbar (free-floating, centered) -->
+    <div class="nav-wrap container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary rounded-3 shadow-sm mx-auto">
+        <div class="container-fluid justify-content-center">
+          <a class="navbar-brand me-3 brand-title" href="index.html">Vecta Corp</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">About Us</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Overview</a></li>
+                  <li><a class="dropdown-item" href="#">Company History</a></li>
+                  <li><a class="dropdown-item" href="#">Management</a></li>
+                  <li><a class="dropdown-item" href="#">Careers</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Solutions</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#vprospect">vProspect</a></li>
+                  <li><a class="dropdown-item" href="#vconvert">vConvert</a></li>
+                  <li><a class="dropdown-item" href="#vretain">vRetain</a></li>
+                </ul>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#">Support</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Two-column layout with Scrollspy: content left, nav right -->
+    <div class="container content-wrap">
+      <div class="row g-4">
+        <!-- Left content -->
+        <div class="col-lg-8">
+          <!-- vProspect -->
+          <section id="vprospect" class="section-block pb-4">
+            <h2>vProspect 2.0</h2>
+            <p>Define and research your target audience, define your strategy to reach that audience and present a strong and memorable brand to that audience. vProspect can help your business:</p>
+            <ul>
+              <li>Define your target audience and competition.</li>
+              <li>Research your competition and your target audience's behavior, needs, technical know-how level, etc.</li>
+              <li>Establish a conceptual and visual identity that corresponds to the defined direction of the company.</li>
+              <li>Ensure consistency across all media and establish corporate guidelines for cohesion.</li>
+              <li>Define or re-define service/product offerings and expansion strategies.</li>
+              <li>Implement SEO across online materials.</li>
+            </ul>
+          </section>
+          <hr />
+          <!-- vConvert -->
+          <section id="vconvert" class="section-block pb-4">
+            <h2>vConvert 2.0</h2>
+            <p>Create a highly user-friendly and easy-to-navigate information architecture that will help your prospects interact with the company on a highly interactive level. vConvert can help your business:</p>
+            <ul>
+              <li>Build a visual and functional front end focused on exceptional UX while conveying company and product information.</li>
+              <li>Cause the desired emotional response to facilitate conversion.</li>
+              <li>Build sites that advertise, motivate, excite, and inspire — encouraging recall and referrals.</li>
+              <li>Research audience behavior, needs, and technical know-how.</li>
+              <li>Develop back-end programs to enable transactions and centralized data access from any location.</li>
+              <li>Create logical information architecture so users find content quickly and easily.</li>
+            </ul>
+          </section>
+          <hr />
+          <!-- vRetain -->
+          <section id="vretain" class="section-block pb-4">
+            <h2>vRetain 1.0</h2>
+            <p>Build on existing customer relationships to improve productivity and maximize customer loyalty, while growing revenues. vRetain can help your business:</p>
+            <ul>
+              <li>Streamline infrastructure via automation, centralization, and information sharing across departments with efficient prospect/customer tracking.</li>
+              <li>Collect crucial data to keep in touch with users in a customized, highly targeted way.</li>
+              <li>Analyze visitor behavior (traffic, usability, polling) and recommend improvements to usability and user experience.</li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- Right side Scrollspy nav -->
+        <div class="col-lg-4">
+          <div id="solutions-nav" class="nav flex-column nav-pills gap-2">
+            <a class="nav-link" href="#vprospect">vProspect</a>
+            <a class="nav-link" href="#vconvert">vConvert</a>
+            <a class="nav-link" href="#vretain">vRetain</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="container">
+      <hr />
+      <p class="small text-muted mb-0">© Vecta Corporation — Solutions.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
